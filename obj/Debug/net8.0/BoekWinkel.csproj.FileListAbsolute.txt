@@ -1,0 +1,14 @@
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.AssemblyInfoInputs.cache
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.AssemblyInfo.cs
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.csproj.CoreCompileInputs.cache
+C:\Users\Abdullah\source\repos\BoekWinkel\bin\Debug\net8.0\BoekWinkel.exe
+C:\Users\Abdullah\source\repos\BoekWinkel\bin\Debug\net8.0\BoekWinkel.deps.json
+C:\Users\Abdullah\source\repos\BoekWinkel\bin\Debug\net8.0\BoekWinkel.runtimeconfig.json
+C:\Users\Abdullah\source\repos\BoekWinkel\bin\Debug\net8.0\BoekWinkel.dll
+C:\Users\Abdullah\source\repos\BoekWinkel\bin\Debug\net8.0\BoekWinkel.pdb
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.dll
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\refint\BoekWinkel.dll
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.pdb
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\BoekWinkel.genruntimeconfig.cache
+C:\Users\Abdullah\source\repos\BoekWinkel\obj\Debug\net8.0\ref\BoekWinkel.dll
